@@ -1,0 +1,10 @@
+{
+  "name": "notifications-service",
+  "version": "1.0.0",
+  "description": "Transactional email and SMS delivery",
+  "private": true,
+  "dependencies": {
+    "tough-cookie": "4.1.2",
+    "semver": "7.3.7"
+  }
+}
